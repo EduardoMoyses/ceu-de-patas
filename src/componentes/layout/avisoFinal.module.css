@@ -1,0 +1,156 @@
+.passoApasso {
+    width: 95%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background-color: #abe5fc3d;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+
+.titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    color: #17466b;
+}
+
+.titulo h2 {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Nutrito', sans-serif;
+}
+
+.titulo svg {
+    width: 80px;
+    height: 80px;
+}
+
+.etapas {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.etapa {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    background-color: #a8c2cf70;
+    border-radius: 18px;
+}
+
+.numero {
+    min-width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4ba5ca;
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.icone {
+    font-size: 27px;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.conteudo h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #17466b;
+}
+
+.conteudo p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #40566a;
+}
+
+.bannerFinal {
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background-color: #d9f2ff;
+    border-radius: 25px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.bannerFinal img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.bannerTexto {
+    width: 100%;
+    color: #17466b;
+}
+
+.bannerTexto h2 {
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.bannerTexto p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+.bannerInfo {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.bannerInfo span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #367fa4;
+}
+
+.logoInstituto {
+    width: 100%;
+    padding-top: 12px;
+    border-top: 2px solid #75b9d7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #17466b;
+}
+
+.logoInstituto span {
+    font-size: 55px;
+    line-height: 1;
+    color: #319fc9;
+}
+
+.logoInstituto strong {
+    font-size: 12px;
+}

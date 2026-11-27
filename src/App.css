@@ -1,0 +1,10 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    --azul-ciano: #39a6d4;
+    --azul-petroleo: #255073;
+    --azul-celeste: #35A7D4;
+    --azul-acinzentado: #395268;
+}

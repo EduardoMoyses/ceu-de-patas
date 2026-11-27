@@ -1,0 +1,142 @@
+@font-face {
+    font-family: 'Nutrito';
+    src: url(../../fontes/Nunito/static/Nunito-ExtraBold.ttf) format(truetype);
+}
+
+@font-face {
+    font-family: 'Nutrito-light';
+    src: url(../../fontes/Nunito/static/Nunito-Light.ttf) format(truetype);
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    height: 88vh;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    background-image: url('./../../img/banner/posterBanner.png');
+    background-size: 142% 200%;
+    background-repeat: no-repeat;
+    background-position: 6% 70%;
+}
+
+.botoes {
+    margin-top: auto;
+}
+
+.titulo {
+    font-family: 'Nutrito', sans-serif;
+    font-size: 28px;
+    color: var(--azul-petroleo);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.116);
+}
+
+.titulo span {
+    color: var(--azul-celeste);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.116);
+}
+
+.paragrafo {
+    display: inline-block;
+    font-family: 'Nutrito-light', sans-serif;
+    font-weight: bolder;
+    font-size: 12px;
+    color: var(--azul-acinzentado);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.096);
+    border-radius: 10px;
+     background: linear-gradient(
+        90deg,
+        rgba(203, 255, 252, 0.45) 0%,
+        rgba(203, 255, 252, 0.35) 35%,
+        rgba(203, 255, 252, 0.12) 75%,
+        transparent 100%
+    );
+    margin-left: 5px;
+}
+
+.titulo, .paragrafo {
+    padding: 10px;
+}
+
+.content {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.botoes {
+    margin-top: auto;
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao, .botao2 {
+    font-family: 'nutrito', sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: var(--azul-ciano);
+    color: white;
+    width: 150px;
+    border: 1px solid rgba(0, 0, 0, 0.411);
+    border-radius: 20px;
+    padding: 5px;
+    margin: auto;
+}
+
+.botao svg {
+    width: 30px;
+    height: 30px;
+}
+
+.botao2 {
+    background-color: rgba(255, 255, 255, 0.418);
+    color: var(--azul-celeste);
+    border: 1px solid var(--azul-ciano);
+    margin-bottom: 10px;
+}
+
+
+@media screen and (min-width: 376px) and (max-width: 500px) {
+    .banner {
+        height: 92vh;
+        background-size: 130% 165%;
+    }
+
+    .content {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .titulo {
+        font-size: 2em;
+    }
+
+    .paragrafo {
+        font-size: 17px;
+        margin-top: 15px;
+    }
+
+    .botoes {
+        width: 100%;
+        align-items: center;
+        margin-top: 0;
+        margin-bottom: 25px;
+    }
+
+    .botao, .botao2 {
+        width: 180px;
+        height: 60px;
+    }
+}
